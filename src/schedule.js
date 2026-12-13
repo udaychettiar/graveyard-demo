@@ -1,4 +1,4 @@
-const format = require('date-fns/format');
+const { format } = require('date-fns');
 const ms = require('ms');
 
 const formatDue = (date) => format(date, 'MMM d, yyyy');
