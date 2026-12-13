@@ -10,7 +10,7 @@ const Task = z.object({
 function addTask(input) {
   const result = Task.safeParse(input);
   if (!result.success) {
-    return { ok: false, errors: result.error.errors.map((e) => e.path.join('.')) };
+    return { ok: false, errors: result.error.issues.map((e) => e.path.join('.')) };
   }
   return { ok: true, task: { id: nanoid(8), ...result.data } };
 }
