@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "chalk": "6.0.1",
-    "date-fns": "2.30.0",
+    "date-fns": "4.4.0",
     "marked": "4.3.0",
     "ms": "2.1.2",
     "nanoid": "3.3.7",
